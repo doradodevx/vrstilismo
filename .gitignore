@@ -1,0 +1,26 @@
+### Project-level
+.DS_Store
+
+### Local composer binary
+/bin/
+
+### Drupal (recommended-project)
+/drupal/vendor/
+/drupal/web/core/
+/drupal/web/modules/contrib/
+/drupal/web/themes/contrib/
+/drupal/web/profiles/contrib/
+/drupal/web/libraries/
+
+### Site-local settings / generated files
+/drupal/web/sites/*/settings.local.php
+/drupal/web/sites/*/services.local.yml
+/drupal/web/sites/*/files/
+
+### Build artefacts / caches
+/drupal/web/sites/*/php/
+/drupal/web/sites/*/files/php/
+/drupal/web/sites/*/files/styles/
+/drupal/web/sites/*/files/css/
+/drupal/web/sites/*/files/js/
+
